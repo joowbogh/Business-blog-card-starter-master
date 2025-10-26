@@ -1,0 +1,74 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #F2F5F9;
+  --secondary-color: #FFFFFF;
+  --font-color: #111729;
+  --background-color: #4A5567;
+}
+
+main{
+  background: var(--primary-color);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.content{
+  background: var(--secondary-color);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.hero-image{
+  background: url('./resources/hero-image-1.jpg') no-repeat center/cover;
+  width: 100%;
+  height: 350px;
+  border-radius: 20px 20px 0 0;
+  position: relative;
+}
+.hero-image img{
+position: absolute;
+bottom: -1px;
+width: 100%;
+}
+.title,.mini-title{
+  margin: 20px;
+  padding: 0 10px 30px;
+}
+ h1{
+  font-family: Poppins;
+  font-size: 24px;
+  color: var(--font-color);
+  font-weight: 600;
+}
+p{
+  font-family: Lato;
+  font-size: 16px;
+  color: var(--background-color);
+  line-height: 1.5;
+}
+h3{
+  font-family: Lato;
+  font-size: 16px;
+}
+h1,h3{
+  width: 350px;
+}
+.mini-title img{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.mini-title{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 0;
+}
