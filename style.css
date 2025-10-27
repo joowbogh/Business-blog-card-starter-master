@@ -40,7 +40,7 @@ width: 100%;
 }
 .title,.mini-title{
   margin: 20px;
-  padding: 0 10px 30px;
+  padding: 0 10px 10px;
 }
  h1{
   font-family: Poppins;
@@ -53,6 +53,7 @@ p{
   font-size: 16px;
   color: var(--background-color);
   line-height: 1.5;
+  width: 350px;
 }
 h3{
   font-family: Lato;
@@ -71,4 +72,19 @@ h1,h3{
   align-items: center;
   gap: 15px;
   margin-top: 0;
+}
+@media (max-width: 600px) {
+  main{
+    height: auto;
+    justify-content: center;
+    align-items: center;
+  }
+  .content{
+    width: 80%;
+    margin: 30px 0;
+  }
+  .hero-image{
+      background: url('./resources/hero-image.jpg') no-repeat center/cover;
+
+  }
 }
